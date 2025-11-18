@@ -1,0 +1,5 @@
+Administrador;Admin;admin;admin
+Administrador;Vinicius;balbino;1234
+Administrador;teste;teste;1234
+Bibliotecario;java;java;1234
+Leitor;pablo;pablo;1234
